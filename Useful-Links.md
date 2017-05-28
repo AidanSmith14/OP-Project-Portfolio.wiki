@@ -8,4 +8,6 @@
 
 [OptiKey GitHub](https://github.com/OptiKey/OptiKey/wiki)  
 
-[OptiKey Lite Github](https://github.com/accessibilitysoftwarehub/OptiKeyLite)
+[OptiKey Lite Github](https://github.com/accessibilitysoftwarehub/OptiKeyLite)  
+
+[Install Shield](https://www.flexerasoftware.com/producer/products/software-installation/installshield-software-installer/)
