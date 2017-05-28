@@ -1,8 +1,12 @@
+# Project One
+
 I was moved into the Assistive Technology group halfway through my project one semester. I was to work with the Oculus Rift and Pupil Labs headset to track the user’s eye movements to see where they were looking inside virtual reality, as Pupil Labs had hardware designed to fit inside the Oculus Rift. My initial tasks where to familiarise myself with the hardware I had received, read documentation on the devices and build a computer that could run the Oculus Rift without issues, while my overall objective was to extract the location on screen the user was focussed on from the Pupil Labs hardware.
 
 I quickly found a computer that would be suitable for my project but was delayed until the purchase had been finalised. In the meantime I visited the Oculus Rift developer documentation and Pupil Labs GitHub pages daily learning everything I could about the hardware. Once the parts to the computer arrived, I assembled them computer and got the Oculus Rift up and running. Before the end of semester, I had managed to build an application that gave the X and Y coordinates the user wearing the Pupil Labs headset was looking at on the screen. A GitHub repository containing this code can be found here.
 
 I found this semester challenging as I was not only working with hardware that many people have not had experience working with, but also I was working alone. Although it was challenging, I enjoyed getting the chance to work with brand new hardware and building a useful application. It was also challenging reading a lot of documentation, but found out first-hand how important reading the documentation can be. 
+
+# Project Two
 
 The start of my project two semester began with finding out Oculus were working themselves on eye tracking for the Oculus Rift now, making my work redundant. This meant I was now tasked with creating an application that would allow users who had lost the ability to use their arms, the chance to control the use of the Oculus Rift with just their eyes. I also had a project one student join my team. 
 
