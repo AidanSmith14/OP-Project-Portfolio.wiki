@@ -1,3 +1,5 @@
-Trello Cards
-GitHub Commits
+Trello Cards  
+
+GitHub Commits  
+
 Slack Communication
