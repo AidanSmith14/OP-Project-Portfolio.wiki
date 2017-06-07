@@ -4,4 +4,4 @@ A screenshot of the Python code used to retrieve the data from the Pupil Labs he
 
 # Xaml Keyboard   
 
-A screenshot of the xaml code for one of the keyboards I created. [Click Here](https://github.com/AidanSmith14/OP-Project-Portfolio/blob/master/Images/xamlKeyboard.JPG) to view.
+A screenshot of the xaml code for one of the keyboards I created. [Click Here](https://raw.githubusercontent.com/AidanSmith14/OP-Project-Portfolio/master/Images/xamlKeyboard.JPG) to view.
