@@ -1,6 +1,6 @@
 # Pupil Labs Code   
 
-A screenshot of the Python code used to retrieve the data from the Pupil Labs headset. [Click Here](https://github.com/AidanSmith14/OP-Project-Portfolio/blob/master/Images/pythonPupilLabCode.JPG) to view.
+A screenshot of the Python code used to retrieve the data from the Pupil Labs headset. [Click Here](https://raw.githubusercontent.com/AidanSmith14/OP-Project-Portfolio/master/Images/pythonPupilLabCode.JPG) to view.
 
 # Xaml Keyboard   
 
